@@ -23,6 +23,18 @@
       "bytes": 5016429,
       "duration": 418,
       "pubDate": "Fri, 06 Nov 2026 14:03:18 +0000"
+    },
+    {
+      "id": "ep003-1794579345",
+      "number": 3,
+      "topic": "Port congestion: why ships wait and who really pays",
+      "title": "Ep. 3 | Why Ships Wait and Who Pays",
+      "description": "Port congestion creates a massive ripple effect across global supply chains, but who actually bears the financial burden? In this episode of Logistics Tomorrow: Maritime Edition, created and curated by Rachid Ait Bouale, we explore how small delays cascade into warehouses and why container dwell time is a metric you cannot ignore. If you work in shipping, ports or freight, Rachid wants your view: connect with Rachid Ait Bouale on LinkedIn and tell him what's disrupting your operations right now. | AI-voiced episode, created and curated by Rachid Ait Bouale.",
+      "audio": "episodes/ep003.mp3",
+      "cover": "episodes/ep003.png",
+      "bytes": 3628556,
+      "duration": 302,
+      "pubDate": "Fri, 13 Nov 2026 14:15:45 +0000"
     }
   ]
 }

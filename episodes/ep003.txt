@@ -1,0 +1,86 @@
+Why Ships Wait and Who Pays
+
+Port congestion creates a massive ripple effect across global supply chains, but who actually bears the financial burden? In this episode of Logistics Tomorrow: Maritime Edition, created and curated by Rachid Ait Bouale, we explore how small delays cascade into warehouses and why container dwell time is a metric you cannot ignore. If you work in shipping, ports or freight, Rachid wants your view: connect with Rachid Ait Bouale on LinkedIn and tell him what's disrupting your operations right now.
+
+Rachid: Welcome back to Logistics Tomorrow: Maritime Edition, produced by Rachid Ait Bouale, the SAP S/4HANA consultant and PhD researcher in supply chain and maritime logistics.
+
+Rachid: Hello everyone, and thanks for joining us today as we dive into one of the most frustrating bottlenecks in global trade.
+
+Rachid: Just to be clear for our listeners, I am Nadia, your AI co-host, and I am joined by Rachid's AI voice, built from his own notes and research.
+
+Rachid: That is right, Nadia, and today we are tackling port congestion, why ships end up waiting offshore, and who really pays the price for those delays.
+
+Rachid: It always looks so dramatic when you see a line of giant container ships anchored off the coast, waiting to get into a port.
+
+Rachid: It does look dramatic, but from what I see in my research and my experience implementing SAP solutions, it is actually a symptom of much deeper operational friction.
+
+Rachid: So why should anyone outside of the port authority or shipping line actually care that a vessel is sitting out there for a few extra days?
+
+Rachid: Because congestion never stays at the port, Nadia. It cascades directly into inland warehouses, distribution networks, and ultimately retail shelves and production lines.
+
+Rachid: It is like a traffic jam on the highway, except the highway is delivering the raw materials your factory needs tomorrow morning.
+
+Rachid: Exactly that. When a ship is stuck, the components it is carrying are effectively frozen in time, stopping production somewhere downstream.
+
+Rachid: Let us break down how this actually starts, because I imagine most people think it is just a sudden surge of cargo that overwhelms everyone.
+
+Rachid: In my experience, congestion often starts quite small. It might be just a single late vessel throwing off the berth schedule.
+
+Rachid: Just one late ship can mess up an entire port schedule?
+
+Rachid: It certainly can, especially when you factor in missing truck slots, slow customs clearance, and container yards that are already running near full capacity.
+
+Rachid: So it is a domino effect. One missing truck appointment means a container stays in the yard longer, which means less space for the next ship.
+
+Rachid: Precisely. And once the yard is full, cranes have to move boxes around just to reach the ones they need, which slows down vessel turnaround even more.
+
+Rachid: That sounds like an absolute logistical nightmare. And I assume someone has to pay for all of this wasted time.
+
+Rachid: That is the second key point: the cost is shared very unevenly across the supply chain, and shippers almost always end up taking the heavy hit.
+
+Rachid: How does that cost get passed down to the shipper if the port or the carrier caused the delay in the first place?
+
+Rachid: Through mechanisms like demurrage and detention fees, where shippers are charged for containers staying too long in the terminal or holding onto equipment past the agreed time.
+
+Rachid: Wait, so the shipper gets penalized because the port is too congested to let them pick up their cargo?
+
+Rachid: That is often the frustration in the industry. Beyond fees, shippers also pay through stock-outs, meaning they miss sales because their inventory is trapped offshore.
+
+Rachid: That feels a bit like getting a parking ticket because the municipal parking lot is completely gridlocked and you are not allowed to leave.
+
+Rachid: It is a very similar kind of frustration, and it forces supply chain managers to constantly rethink how much buffer inventory they need to hold.
+
+Rachid: Which brings us right to the third key idea, and I know this is something you look at closely: how do we actually measure and manage this effectively?
+
+Rachid: Based on what I see in my work, container dwell time is an absolute key indicator that every logistics team should be tracking closely.
+
+Rachid: Explain dwell time to our listeners. What does it actually tell us?
+
+Rachid: Dwell time measures how long a container sits in the port terminal from the moment it is unloaded until it actually leaves on a truck, train, or barge.
+
+Rachid: So if dwell time starts creeping up, that is your early warning system that congestion is building up.
+
+Rachid: Exactly. It is a vital pulse check. If dwell times increase, you know yard productivity is dropping and demurrage risks are about to spike.
+
+Rachid: Let us give our listeners some practical takeaways they can actually use in their operations starting tomorrow.
+
+Rachid: First, track your container dwell times religiously. Do not just wait for the port authority to publish monthly averages; monitor your own cargo velocity.
+
+Rachid: What is takeaway number two?
+
+Rachid: Improve your terminal appointment visibility. Make sure your trucking partners secure their collection slots early to avoid last-minute terminal blockages.
+
+Rachid: And the third takeaway?
+
+Rachid: Build strong exception-handling workflows in your SAP or ERP systems so you can quickly reroute or adjust production plans when a vessel is delayed.
+
+Rachid: That is so practical. Visibility and preparation are really the best defenses against port chaos.
+
+Rachid: They truly are. You cannot control the weather or port labor disputes, but you can control how quickly your team reacts when the schedule slips.
+
+Rachid: Let us quickly recap our three main takeaways for today. First, port congestion starts with small triggers like late vessels and cascades through the yard. Second, costs are distributed unevenly, with shippers bearing the brunt through demurrage and stock-outs. Third, container dwell time is the critical indicator you must track to stay ahead.
+
+Rachid: If you work in shipping, ports or freight, Rachid wants your view: connect with Rachid Ait Bouale on LinkedIn and tell him what is disrupting your operations right now.
+
+Rachid: Thanks for listening to Logistics Tomorrow: Maritime Edition. We will see you next time.
+
