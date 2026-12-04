@@ -35,6 +35,18 @@
       "bytes": 3628556,
       "duration": 302,
       "pubDate": "Fri, 13 Nov 2026 14:15:45 +0000"
+    },
+    {
+      "id": "ep004-1796395059",
+      "number": 4,
+      "topic": "Blockchain in shipping: hype or real value?",
+      "title": "Ep. 4 | Blockchain in Shipping: Hype or Real Value?",
+      "description": "In this episode, Nadia and the AI voice of Rachid Ait Bouale explore whether blockchain solves real maritime bottlenecks or remains tech hype. Drawing directly on Rachid's practical perspective, they break down multi-party trust, platform adoption challenges, and why solving document friction must come before choosing the technology. If you work in shipping, ports or freight, Rachid wants your view: connect with Rachid Ait Bouale on LinkedIn and tell him what's disrupting your operations right now. | AI-voiced episode, created and curated by Rachid Ait Bouale.",
+      "audio": "episodes/ep004.mp3",
+      "cover": "episodes/ep004.png",
+      "bytes": 5918732,
+      "duration": 493,
+      "pubDate": "Fri, 04 Dec 2026 14:37:39 +0000"
     }
   ]
 }
